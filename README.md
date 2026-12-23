@@ -209,6 +209,36 @@ Dica: depois de se inscrever, registre essa rotina na ferramenta Meta de Estudo 
 Esse ritmo parece possível para você?
 ```
 
+### Bônus: seu próximo passo
+
+**Prompt enviado:**
+
+```
+Quero escolher meu próximo passo na Carreira AI Builder.
+Quero construir: um app para os pedidos do meu negócio.
+Programação: o básico.
+Objetivo: tirar uma ideia do papel.
+```
+
+**Resposta do DIO Agent (no Hermes):**
+
+```
+Caminho recomendado: Formação Inteligência Artificial Aplicada a Negócios — depois da base, se você ainda não fez a Formação Inteligência Artificial na Prática.
+
+Por que combina com você:
+- Seu projeto é um problema de negócio, não um software genérico: o foco é resolver o fluxo de pedidos do seu negócio.
+- Você tem só o básico de programação. A formação foi feita para criar produto digital com vibe coding no Lovable e automações no n8n, sem depender de programar do zero. Você vai precisar revisar o que a IA gera e entender o que está pedindo, mas não precisa virar desenvolvedor tradicional.
+- Seu objetivo é tirar a ideia do papel. O caminho vai de validar e desenhar a ideia até construir uma versão mínima e publicar algo que usuários reais possam testar.
+
+O que você vai construir: um app de pedidos em uma versão mínima, com o fluxo principal funcionando — por exemplo, registrar o pedido, ver o status e acompanhar o que acontece. Não tente colocar todos os recursos de uma vez.
+
+Antes de começar, tenha claro o fluxo principal do seu negócio: quem pede, como o pedido precisa ser registrado e como você vai acompanhar. Escolha também o que é essencial no primeiro versão.
+
+Uma observação: a base da carreira, Inteligência Artificial na Prática, vem primeiro para quem ainda não fez. Ela dá o método de usar IA com prompt e contexto, que a formação de produto usa.
+
+Você já concluiu a Formação Inteligência Artificial na Prática? Se não, o próximo passo é ela; se sim, podemos seguir direto para Aplicada a Negócios e montar o plano de estudos.
+```
+
 ### Como foi para você
 
 Fiz o desafio no Linux, no terminal, usando o **Hermes** como harness (em vez do Antigravity, que é um app gráfico e não rodava no meu ambiente), com o DIO Agent clonado direto do GitHub.

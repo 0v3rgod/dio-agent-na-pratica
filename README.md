@@ -167,7 +167,7 @@ Uma dica prática: coloque um print(i) e um print(soma) dentro do laço e rode c
 
 ```
 Quero montar um plano de estudos.
-Trilha: Carreira AI Builder da DIO (https://www.dio.me/#careers)
+Trilha: CI&T - Jornada GenAI (https://web.dio.me/track/ci-t-jornada-genai)
 Objetivo: concluir em 4 semanas.
 Meu nível: iniciante.
 Tempo: 1 hora por dia, de segunda a sexta.
@@ -176,41 +176,37 @@ Tempo: 1 hora por dia, de segunda a sexta.
 **Resposta do DIO Agent (no Hermes):**
 
 ```
-Boa escolha. Vamos montar em cima do conteúdo real da DIO, não em uma ideia genérica.
+Vamos montar em cima do conteúdo real do Bootcamp CI&T - Jornada GenAI. Ele é voltado a quem está no início da atuação em tecnologia, então combina com seu nível de iniciante. O bootcamp tem 5 módulos: quatro com 4 atividades cada e o último com 3, além de um projeto de Spec-Driven Development — conduzir um trabalho com agentes de IA da especificação até o code review.
 
-Sua base é a Carreira AI Builder → Formação Inteligência Artificial na Prática. É a porta de entrada da carreira e a certa para iniciante agora; as outras três (Aplicada a Negócios, SaaS com Claude Code e Orquestração de Agentes) são caminhos que você escolhe depois. A formação tem 3 módulos, com 3 atividades em cada, e um projeto final: configurar o DIO Agent e usá-lo para montar plano de estudos, destravar desafios e planejar carreira. A página fala em "poucas horas" e não exige pré-requisito. Como você tem 20 horas no total (1 hora, 5 dias por semana, 4 semanas), sobra tempo para prática e revisão — e é isso que transforma assistir em aprender.
+A página não mostra uma carga horária confiável (o contador aparece como 0), então o cronograma abaixo é uma estimativa para as suas 20 horas (1 hora x 5 dias x 4 semanas). Um aviso honesto: 19 atividades mais projeto e preparação de candidatura em 20 horas é apertado. O plano assume atividades curtas e coloca revisão em cada dia. Se algo demorar mais, priorize o projeto e a candidatura em vez de acumular conteúdo.
 
-Semana 1 — Módulo 1: Entendendo a IA que você já usa
-Segunda a quarta: as 3 atividades do módulo, uma por dia.
-Quinta: revisar anotações e listar 3 situações do dia a dia em que você usa IA e o que gostaria de melhorar.
-Sexta: observar uma resposta de IA e anotar o que funcionou e o que limitou.
+Semana 1 — Módulo 1: Potencializando sua jornada com IA e agentes
+Segunda a quinta: uma atividade por dia (4 atividades).
+Sexta: revisar anotações e aplicar em uma tarefa real — escolha uma rotina sua e veja como um agente pode ajudar a planejá-la.
 
-Semana 2 — Módulo 2: Prompt e Contexto: Pedindo Bem à IA
-Segunda a quarta: as 3 atividades do módulo.
-Quinta: pegar dois prompts seus reais (um para estudar, um para uma tarefa) e reescrever com mais contexto; comparar as respostas.
-Sexta: revisar e anotar 3 padrões que melhoraram o resultado.
+Semana 2 — Módulo 2: Prompt e Contexto: Do Objetivo ao Plano com IA
+Segunda a quinta: uma atividade por dia.
+Sexta: pegue um prompt seu real, reescreva com mais contexto e objetivo e compare as respostas.
 
-Semana 3 — Módulo 3: Seu Primeiro Assistente e o Próximo Passo
-Segunda a quarta: as 3 atividades do módulo.
-Quinta: começar o projeto final, configurando o DIO Agent na máquina seguindo o passo a passo da formação.
-Sexta: usar o agente numa tarefa simples e anotar o que funcionou e o que não funcionou.
+Semana 3 — Módulo 3: Do Plano à Ação com um Assistente de IA
+Segunda a quinta: uma atividade por dia.
+Sexta: use o assistente de IA para planejar uma tarefa real e anote o que funcionou e o que precisou de ajuste.
 
-Semana 4 — Projeto final e próximos passos
-Segunda: refinar o plano de estudos que você montou — o que você fez aqui pode ser o primeiro uso do agente.
-Terça: usar o agente para destravar um desafio de código; você tem um em andamento.
-Quarta: criar um plano estratégico de carreira com apoio da IA.
-Quinta: organizar as evidências (anotações, prints, o que construiu) para o portfólio.
-Sexta: escrever uma síntese do que aprendeu e escolher qual caminho seguir: produto, SaaS ou agentes.
+Semana 4 — Módulos 4 e 5: software com agentes e candidaturaSegunda a quarta: Módulo 4, desenvolvendo software com agentes de IA e construindo o projeto da spec ao code review.
+Quinta: concluir o projeto e revisar o code review.
+Sexta: Módulo 5, preparando sua candidatura ao CI&T Next Gen AI, e organizar o portfólio: o projeto, o que você fez e o que aprendeu.
+
+As mentorias ao vivo e o desafio em grupo fazem parte da trilha. Confira os horários na área do bootcamp e encaixe quando houver sessão, pois eles não têm dia fixo neste cronograma.
 
 Marcos:
-Fim da semana 1: explicar com suas palavras como os modelos respondem e quando usar chatbot, copiloto ou agente.
-Fim da semana 2: montar um prompt com contexto e comparar antes e depois.
-Fim da semana 3: agente configurado e usado em uma tarefa real.
-Fim da semana 4: projeto final entregue e próximo caminho definido.
+Fim da semana 1: explicar com suas palavras como agentes de IA podem apoiar planejamento e desenvolvimento.
+Fim da semana 2: montar um prompt com contexto e objetivo claros.
+Fim da semana 3: usar um assistente de IA para planejar e executar uma tarefa real.
+Fim da semana 4: projeto spec → code review entregue e candidatura preparada.
 
-Uma dica: depois de se inscrever, registre essa rotina na ferramenta Meta de Estudo da DIO, definindo dias e horário, para acompanhar o progresso e receber lembretes por e-mail.
+Dica: depois de se inscrever, registre essa rotina na ferramenta Meta de Estudo da DIO, com dias e horário, para acompanhar o progresso e receber lembretes por e-mail.
 
-Esse ritmo de 1 hora por dia, de segunda a sexta, parece possível para você?
+Esse ritmo parece possível para você?
 ```
 
 ### Como foi para você
